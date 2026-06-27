@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn-primary {
+    @apply px-5 py-2 bg-gold text-charcoal font-semibold rounded cursor-pointer border-none;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-transparent text-charcoal border-2 border-charcoal rounded font-medium cursor-pointer hover:bg-charcoal hover:text-warm-white;
+  }
+
+  .btn-small {
+    @apply px-3 py-1 text-sm;
+  }
+
+  .input-field {
+    @apply w-full px-3 py-2 border-2 border-charcoal rounded text-base;
+  }
+
+  .approval-card {
+    @apply bg-white border border-gray-200 rounded-lg p-6 mb-6;
+  }
+
+  .property-card {
+    @apply bg-gray-50 border border-gray-200 rounded-lg p-6;
+  }
+
+  .property-photo {
+    @apply w-full h-44 bg-gray-300 rounded flex items-center justify-center text-gray-400 text-sm mb-4;
+  }
+
+  .tab-button {
+    @apply px-6 py-3 text-gray-600 font-medium cursor-pointer;
+  }
+
+  .tab-button.active {
+    @apply text-charcoal border-b-4 border-b-gold;
+  }
+}
+
+body {
+  @apply bg-warm-white;
+}
